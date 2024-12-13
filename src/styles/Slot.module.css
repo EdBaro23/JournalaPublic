@@ -1,0 +1,34 @@
+/* styles/Slot.module.css */
+
+.slot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-bottom: 10px;
+  }
+  
+  .title {
+    font-weight: bold;
+  }
+  
+  .uploadButton {
+    background-color: #6a5acd;
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .uploadButton:hover {
+    background-color: #584b9a;
+  }
+  
+  .checkmark {
+    color: green;
+    font-size: 20px;
+  }
+  

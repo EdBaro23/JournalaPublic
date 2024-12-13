@@ -1,0 +1,50 @@
+/* styles/Navbar.module.css */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: var(--primary-color);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--text-color);
+}
+
+.navLinks {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.navLinks li {
+  display: inline-block;
+}
+
+.navLinks a {
+  text-decoration: none;
+  color: var(--text-color);
+  font-size: 16px;
+}
+
+.login {
+  font-weight: bold;
+}
+
+.ctaButton {
+  padding: 8px 16px;
+  font-weight: bold;
+  background-color: var(--tertiary-color);
+  color: #ffffff;
+  border-radius: 5px;
+  text-decoration: underline;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.ctaButton:hover {
+  background-color: var(--highlight);
+  transform: scale(1.05);
+}

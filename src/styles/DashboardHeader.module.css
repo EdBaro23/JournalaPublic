@@ -1,0 +1,34 @@
+/* styles/DashboardHeader.module.css */
+.header {
+    text-align: center;
+    margin: 50px 0;
+  }
+  
+  .greeting {
+    font-size: 36px;
+    font-weight: 700;
+    animation: fadeIn 1.5s ease forwards;
+  }
+  
+  .userName {
+    color: var(--primary-color);
+  }
+  
+  .subheading {
+    font-size: 18px;
+    color: var(--text-light);
+    margin-top: 10px;
+    animation: fadeIn 2s ease forwards;
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
