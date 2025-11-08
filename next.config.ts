@@ -1,10 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  env: {
-    DATABASE_URL: "postgresql://postgres:Qwopip$$749@localhost:5432/diary_1",
-    JWT_SECRET: "your_secret_key"
-  }
+  // Environment variables should be configured in:
+  // - .env.local for local development
+  // - Your deployment platform's environment settings for production
+  // NEVER hardcode secrets in this file
 };
 
 export default nextConfig;
